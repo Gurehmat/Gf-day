@@ -1,0 +1,1181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8cddd" />
+  <title>happy gf day, trisha ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #6a4764;
+      --deep-pink: #b94f77;
+      --pink: #f2a9c1;
+      --pale-pink: #ffe1ea;
+      --cream: #fff9e9;
+      --lavender: #c8b9ec;
+      --blue: #c8e3f1;
+      --pixel: "Press Start 2P", "Courier New", monospace;
+      --hand: "Caveat", "Comic Sans MS", cursive;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body { width: 100%; min-height: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      overflow: hidden;
+      color: var(--ink);
+      background: linear-gradient(125deg, #f9c9dc, #d9c8f3, #c6e6f2, #ffd6e3);
+      background-size: 350% 350%;
+      animation: dreamy-sky 14s ease-in-out infinite;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(255,255,255,.55) 0 2px, transparent 3px),
+        radial-gradient(circle at 83% 78%, rgba(255,255,255,.45) 0 2px, transparent 3px);
+      background-size: 44px 44px, 57px 57px;
+      opacity: .6;
+    }
+
+    @keyframes dreamy-sky {
+      0%, 100% { background-position: 0% 45%; }
+      50% { background-position: 100% 55%; }
+    }
+
+    .sparkle-field,
+    .burst-field {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .sparkle-field { z-index: 0; }
+    .burst-field { z-index: 20; }
+
+    .floaty {
+      position: absolute;
+      bottom: -40px;
+      left: var(--left);
+      color: var(--color);
+      font-size: var(--size);
+      opacity: 0;
+      filter: drop-shadow(0 2px 1px rgba(124, 76, 113, .12));
+      animation: float-up var(--speed) linear var(--delay) infinite;
+    }
+
+    @keyframes float-up {
+      0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-8deg); }
+      12% { opacity: .72; }
+      55% { transform: translate3d(20px, -54vh, 0) rotate(8deg); }
+      88% { opacity: .45; }
+      100% { opacity: 0; transform: translate3d(-8px, -112vh, 0) rotate(-4deg); }
+    }
+
+    .storybook {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100svh;
+      min-height: 520px;
+      isolation: isolate;
+    }
+
+    .page {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 28px 20px 92px;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+      transition: opacity 400ms ease, transform 400ms ease, visibility 400ms;
+      pointer-events: none;
+    }
+
+    .page.active {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .page.leaving {
+      opacity: 0;
+      visibility: visible;
+      transform: translateY(-20px);
+    }
+
+    .page-inner {
+      width: min(92vw, 720px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      text-align: center;
+    }
+
+    .pixel-kicker {
+      margin: 0;
+      font: 400 clamp(.78rem, 2.3vw, 1.05rem)/1.65 var(--pixel);
+      color: #744e70;
+      text-shadow: 2px 2px 0 rgba(255,255,255,.55);
+      letter-spacing: .02em;
+    }
+
+    .mini-stars {
+      margin-left: .4em;
+      color: #fff9cf;
+      text-shadow: 1px 1px 0 #bd7894;
+      animation: blink 1.5s steps(2, end) infinite;
+    }
+
+    @keyframes blink { 50% { opacity: .35; } }
+
+    .envelope,
+    .mail-open .pocket {
+      position: relative;
+      width: min(78vw, 390px);
+      aspect-ratio: 1.55;
+      background: #fff7df;
+      border: 4px solid #946c82;
+      border-radius: 7px 7px 14px 14px;
+      box-shadow: 8px 10px 0 rgba(108, 72, 105, .14), inset 0 -7px 0 rgba(222, 186, 181, .18);
+      filter: drop-shadow(0 16px 16px rgba(117, 79, 110, .12));
+    }
+
+    .envelope::before,
+    .envelope::after,
+    .mail-open .pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .envelope::before,
+    .mail-open .pocket::before {
+      background:
+        linear-gradient(32deg, transparent 49.2%, #946c82 49.5% 50.5%, transparent 50.8%) left bottom / 50% 100% no-repeat,
+        linear-gradient(-32deg, transparent 49.2%, #946c82 49.5% 50.5%, transparent 50.8%) right bottom / 50% 100% no-repeat;
+      opacity: .82;
+    }
+
+    .envelope::after {
+      clip-path: polygon(0 0, 100% 0, 50% 62%);
+      background: #f7eacb;
+      border-bottom: 3px solid #946c82;
+    }
+
+    .stamp-lines {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      z-index: 2;
+      width: 64px;
+      height: 33px;
+      border-top: 3px dashed #d394aa;
+      border-bottom: 3px dashed #d394aa;
+      opacity: .55;
+    }
+
+    .wax-seal {
+      position: absolute;
+      z-index: 4;
+      left: 50%;
+      top: 53%;
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      transform: translate(-50%, -50%) rotate(-5deg);
+      border: 4px solid #a73e66;
+      border-radius: 48% 52% 46% 54%;
+      color: #fff1f5;
+      background: #d9688c;
+      box-shadow: inset 0 0 0 4px #ea8faa, 3px 4px 0 rgba(105, 54, 84, .22);
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .button-row {
+      position: absolute;
+      z-index: 12;
+      left: 50%;
+      bottom: max(24px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+    }
+
+    .next-button {
+      min-width: 148px;
+      min-height: 54px;
+      padding: 14px 20px;
+      border: 3px solid #714e70;
+      border-radius: 10px;
+      color: #66465f;
+      background: #fff8de;
+      box-shadow: 4px 5px 0 #a96d8a, inset 0 -4px 0 #f4c9d2;
+      font: 400 .78rem/1.3 var(--pixel);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+    }
+
+    .next-button::after { content: "  ›"; color: #d34f7f; }
+    .next-button.open-button::after { content: "  ♡"; }
+
+    .next-button:hover {
+      transform: translate(-1px, -2px) rotate(-.5deg);
+      background: #fffdf0;
+      box-shadow: 6px 7px 0 #a96d8a, inset 0 -4px 0 #f4c9d2;
+    }
+
+    .next-button:active {
+      transform: translate(3px, 4px);
+      box-shadow: 1px 1px 0 #a96d8a, inset 0 -2px 0 #f4c9d2;
+    }
+
+    .next-button:focus-visible { outline: 4px dotted white; outline-offset: 6px; }
+
+    /* the opened letter */
+    .mail-open {
+      position: relative;
+      width: min(78vw, 390px);
+      aspect-ratio: 1.55;
+      margin-top: min(37vw, 188px);
+      perspective: 1000px;
+    }
+
+    .mail-open .pocket {
+      position: absolute;
+      z-index: 3;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+    }
+
+    .mail-open .flap {
+      position: absolute;
+      z-index: 1;
+      left: 0;
+      right: 0;
+      bottom: calc(100% - 4px);
+      height: 62%;
+      clip-path: polygon(0 100%, 50% 0, 100% 100%);
+      background: #f7eacb;
+      border: 4px solid #946c82;
+      transform-origin: bottom center;
+      transform: rotateX(14deg);
+    }
+
+    .letter-card {
+      position: absolute;
+      z-index: 2;
+      left: 9%;
+      right: 9%;
+      bottom: 22%;
+      height: 150%;
+      padding: 26px 24px 55%;
+      display: grid;
+      place-items: center;
+      align-content: center;
+      border: 3px dashed #d28fa6;
+      border-radius: 4px;
+      background:
+        linear-gradient(rgba(255,255,255,.25), rgba(255,255,255,.25)),
+        repeating-linear-gradient(#fffdf2 0 31px, #e9d8e9 32px 33px);
+      box-shadow: 5px 6px 0 rgba(106,71,100,.14);
+      transform: translateY(0) rotate(.8deg);
+    }
+
+    .active .letter-card { animation: letter-rise 850ms cubic-bezier(.2,.8,.2,1) 130ms both; }
+    .active .mail-open .flap { animation: flap-open 650ms ease-out both; }
+
+    @keyframes letter-rise {
+      from { transform: translateY(48%) rotate(-1deg); }
+      to { transform: translateY(0) rotate(.8deg); }
+    }
+
+    @keyframes flap-open {
+      from { transform: rotateX(180deg); z-index: 5; }
+      to { transform: rotateX(14deg); z-index: 1; }
+    }
+
+    .hand-message {
+      margin: 0;
+      max-width: 600px;
+      font: 700 clamp(2.35rem, 7vw, 4.7rem)/1.05 var(--hand);
+      color: #8b4868;
+      text-wrap: balance;
+      text-shadow: 2px 2px 0 #fff;
+    }
+
+    .letter-card .hand-message {
+      font-size: clamp(1.65rem, 5.2vw, 2.85rem);
+      line-height: 1.08;
+      text-align: center;
+    }
+
+    .tiny-note {
+      position: absolute;
+      right: 13%;
+      bottom: 18%;
+      z-index: 6;
+      font: 600 1.15rem var(--hand);
+      color: #c86d8f;
+      transform: rotate(-4deg);
+    }
+
+    .message-panel {
+      position: relative;
+      width: min(88vw, 650px);
+      min-height: 300px;
+      padding: clamp(46px, 9vw, 80px) clamp(26px, 8vw, 68px);
+      display: grid;
+      place-items: center;
+      border: 4px solid var(--ink);
+      border-radius: 18px 10px 20px 12px;
+      background: rgba(255, 250, 235, .88);
+      box-shadow: 9px 10px 0 rgba(110, 72, 106, .16), inset 0 0 0 7px rgba(245, 174, 199, .2);
+      transform: rotate(var(--tilt, -.5deg));
+    }
+
+    .message-panel::before {
+      content: "";
+      position: absolute;
+      inset: 11px;
+      border: 3px dashed #d994ad;
+      border-radius: 11px 5px 12px 7px;
+      pointer-events: none;
+    }
+
+    .message-panel::after {
+      content: "♡  ✦  ♡";
+      position: absolute;
+      top: 23px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #d37498;
+      font: 400 .68rem var(--pixel);
+      white-space: nowrap;
+    }
+
+    .page:nth-of-type(4) .message-panel { --tilt: .6deg; background: rgba(249, 244, 255, .9); }
+    .page:nth-of-type(5) .message-panel { --tilt: -.8deg; background: rgba(241, 250, 255, .9); }
+
+    .message-panel.has-secret {
+      overflow: visible;
+    }
+
+    .message-panel .hand-message {
+      font-size: clamp(1.55rem, 4.6vw, 2.65rem);
+      line-height: 1.12;
+    }
+
+    .fart-tab {
+      position: absolute;
+      z-index: 4;
+      top: 50%;
+      right: 0;
+      transform: translate(calc(100% - 12px), -50%);
+      padding: 10px 8px;
+      border: 3px solid #714e70;
+      border-left: none;
+      border-radius: 0 10px 10px 0;
+      background: #fff4c8;
+      box-shadow: 3px 3px 0 rgba(110, 72, 106, .12);
+      color: #8a5474;
+      font: 600 .95rem/1.1 var(--hand);
+      letter-spacing: .04em;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: background 120ms ease, color 120ms ease, transform 120ms ease;
+    }
+
+    .fart-tab:hover,
+    .fart-tab:focus-visible {
+      background: #ffe9a8;
+      color: #6e3f5d;
+      transform: translate(calc(100% - 8px), -50%);
+    }
+
+    .fart-tab:focus-visible {
+      outline: 3px dotted white;
+      outline-offset: 3px;
+    }
+
+    .fart-tab:active {
+      background: #ffdf8a;
+      transform: translate(calc(100% - 14px), -50%);
+    }
+
+    .fart-cloud {
+      position: absolute;
+      z-index: 5;
+      right: -6px;
+      top: 46%;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    .fart-puff {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: var(--size);
+      height: calc(var(--size) * .72);
+      border-radius: 55% 45% 60% 40%;
+      background: radial-gradient(circle at 36% 34%, #ffffff, rgba(255,255,255,.88) 52%, rgba(255,255,255,0) 74%);
+      opacity: 0;
+      filter: drop-shadow(0 1px 2px rgba(120, 86, 120, .16));
+      animation: fart-drift 900ms ease-out var(--delay) both;
+    }
+
+    .fart-line {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: var(--len);
+      height: 4px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,255,255,0), #ffffff);
+      opacity: 0;
+      filter: drop-shadow(0 1px 1px rgba(120, 86, 120, .14));
+      animation: wind-streak 780ms ease-out var(--delay) both;
+    }
+
+    .fart-whoosh {
+      position: absolute;
+      left: 4px;
+      top: -2px;
+      color: #ffffff;
+      font: 700 1.05rem var(--hand);
+      text-shadow: 0 1px 0 rgba(122, 84, 118, .45), 0 0 6px rgba(255,255,255,.9);
+      opacity: 0;
+      white-space: nowrap;
+      animation: fart-label 850ms ease-out 40ms both;
+    }
+
+    @keyframes fart-drift {
+      0% {
+        opacity: 0;
+        transform: translate(0, 0) scale(.35) rotate(0deg);
+      }
+      18% { opacity: .85; }
+      100% {
+        opacity: 0;
+        transform: translate(var(--x), var(--y)) scale(1.35) rotate(var(--spin));
+      }
+    }
+
+    @keyframes wind-streak {
+      0% { opacity: 0; transform: translate(0, var(--y)) scaleX(.25); }
+      25% { opacity: .95; }
+      100% { opacity: 0; transform: translate(var(--x), var(--y)) scaleX(1); }
+    }
+
+    @keyframes fart-label {
+      0% { opacity: 0; transform: translate(0, 0) scale(.7); }
+      25% { opacity: 1; transform: translate(10px, -8px) scale(1); }
+      100% { opacity: 0; transform: translate(28px, -22px) scale(1.05); }
+    }
+
+    .runner-track {
+      position: fixed;
+      z-index: 10;
+      bottom: max(68px, calc(env(safe-area-inset-bottom) + 54px));
+      left: 0;
+      width: clamp(86px, 13vw, 125px);
+      pointer-events: none;
+      will-change: transform;
+      opacity: 0;
+    }
+
+    .runner-track img {
+      display: block;
+      width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      filter: drop-shadow(3px 5px 0 rgba(87, 56, 85, .14));
+    }
+
+    /* sprites drawn facing left get --face: -1 so they face where they run */
+    .runner-track img { transform: scaleX(var(--face, 1)); }
+    .runner-track.flip-sprite img { --face: -1; }
+
+    .active .runner-track.to-right { animation: run-right 4.2s linear 250ms both; }
+    .active .runner-track.to-left { animation: run-left 4.2s linear 250ms both; }
+    .active .runner-track img { animation: run-bob 300ms ease-in-out 250ms 14 alternate; }
+
+    @keyframes run-right {
+      0% { opacity: 1; transform: translateX(-130px); }
+      94% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(calc(100vw + 20px)); }
+    }
+
+    @keyframes run-left {
+      0% { opacity: 1; transform: translateX(calc(100vw + 20px)) scaleX(-1); }
+      94% { opacity: 1; }
+      100% { opacity: 0; transform: translateX(-130px) scaleX(-1); }
+    }
+
+    @keyframes run-bob {
+      from { transform: translateY(0) rotate(0deg) scaleX(var(--face, 1)); }
+      to { transform: translateY(-7px) rotate(1deg) scaleX(var(--face, 1)); }
+    }
+
+    /* the chibi says hi once it reaches the other side */
+    .chibi-greet {
+      position: fixed;
+      z-index: 11;
+      bottom: max(60px, calc(env(safe-area-inset-bottom) + 48px));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .chibi-greet.at-right { right: clamp(6px, 3vw, 34px); }
+    .chibi-greet.at-left { left: clamp(6px, 3vw, 34px); }
+
+    .greet-sprite {
+      display: block;
+      width: clamp(76px, 12vw, 118px);
+      height: auto;
+      transform-origin: bottom center;
+      image-rendering: pixelated;
+      filter: drop-shadow(3px 5px 0 rgba(87, 56, 85, .14));
+    }
+
+    .greet-bubble {
+      position: relative;
+      margin: 0;
+      width: min(50vw, 250px);
+      padding: 11px 13px 12px;
+      border: 3px solid #714e70;
+      border-radius: 12px;
+      background: #fffaea;
+      box-shadow: 3px 4px 0 rgba(110, 72, 106, .16);
+      color: #6d4a67;
+      font: 400 clamp(.4rem, 1.4vw, .55rem)/1.95 var(--pixel);
+      text-align: center;
+    }
+
+    .greet-bubble::after {
+      content: "";
+      position: absolute;
+      bottom: -9px;
+      width: 13px;
+      height: 13px;
+      background: #fffaea;
+      border-right: 3px solid #714e70;
+      border-bottom: 3px solid #714e70;
+      transform: rotate(45deg);
+    }
+
+    .at-right .greet-bubble::after { right: 22px; }
+    .at-left .greet-bubble::after { left: 22px; }
+
+    .active .chibi-greet { animation: greet-in 460ms cubic-bezier(.2,.9,.3,1.15) 4.55s both; }
+
+    .active .greet-sprite {
+      animation:
+        greet-jump 560ms cubic-bezier(.3,.7,.3,1) 4.7s 3,
+        idle-bob 2s ease-in-out 6.42s infinite;
+    }
+
+    @keyframes greet-in {
+      from { opacity: 0; transform: translateY(16px) scale(.9); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @keyframes greet-jump {
+      0%, 100% { transform: translateY(0) scaleY(1); }
+      22% { transform: translateY(-19px) scaleY(1.06); }
+      52% { transform: translateY(0) scaleY(.93); }
+      72% { transform: translateY(-7px) scaleY(1); }
+    }
+
+    /* finale */
+    .finale-inner { gap: 18px; }
+
+    .finale-card {
+      position: relative;
+      z-index: 3;
+      width: min(82vw, 650px);
+      padding: clamp(38px, 7vw, 64px) 28px;
+      border: 4px double #805470;
+      border-radius: 24px 13px 25px 16px;
+      background: rgba(255, 249, 228, .88);
+      box-shadow: 0 0 0 7px rgba(255,255,255,.35), 10px 12px 0 rgba(102,68,100,.14);
+    }
+
+    .finale-card .hand-message { font-size: clamp(2.4rem, 7vw, 4.8rem); }
+
+    .finale-card .pixel-kicker {
+      margin-bottom: 18px;
+      font-size: clamp(.55rem, 1.7vw, .78rem);
+      color: #c16088;
+    }
+
+    .idle-chibi {
+      position: fixed;
+      z-index: 6;
+      width: clamp(88px, 15vw, 145px);
+      padding: 0;
+      border: none;
+      background: none;
+      cursor: pointer;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .idle-chibi img {
+      display: block;
+      width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      filter: drop-shadow(3px 5px 0 rgba(87, 56, 85, .14));
+      transform-origin: bottom center;
+      animation: idle-bob 2s ease-in-out infinite;
+    }
+
+    .idle-chibi:hover img { filter: drop-shadow(3px 6px 0 rgba(87, 56, 85, .2)) brightness(1.05); }
+    .idle-chibi:focus-visible { outline: 4px dotted white; outline-offset: 4px; border-radius: 8px; }
+
+    .idle-chibi.talking img {
+      animation:
+        chibi-hop 520ms cubic-bezier(.3,.7,.3,1) 1,
+        idle-bob 2s ease-in-out .52s infinite;
+    }
+
+    .idle-wei { top: 3%; left: 3%; }
+    .idle-hanako { top: 3%; right: 3%; }
+    .idle-sasuke { bottom: 7%; left: 3%; }
+    .idle-raiden { bottom: 7%; right: 3%; }
+
+    .idle-wei img { animation-delay: -.15s; }
+    .idle-hanako img { animation-delay: -.75s; }
+    .idle-sasuke img { animation-delay: -1.2s; }
+    .idle-raiden img { animation-delay: -1.65s; }
+
+    .chibi-line {
+      position: absolute;
+      z-index: 2;
+      width: max-content;
+      max-width: min(54vw, 232px);
+      padding: 9px 11px 10px;
+      border: 3px solid #714e70;
+      border-radius: 11px;
+      background: #fffaea;
+      box-shadow: 3px 4px 0 rgba(110, 72, 106, .16);
+      color: #6d4a67;
+      font: 400 clamp(.38rem, 1.25vw, .5rem)/1.95 var(--pixel);
+      text-align: left;
+      opacity: 0;
+      transform: scale(.88);
+      pointer-events: none;
+      transition: opacity 170ms ease, transform 170ms cubic-bezier(.2,.9,.3,1.2);
+    }
+
+    .idle-chibi:not(.talking) .chibi-line { visibility: hidden; }
+    .idle-chibi.talking .chibi-line { opacity: 1; transform: none; }
+
+    .idle-wei .chibi-line { top: 94%; left: 14%; transform-origin: top left; }
+    .idle-hanako .chibi-line { top: 94%; right: 14%; transform-origin: top right; }
+    .idle-sasuke .chibi-line { bottom: 94%; left: 14%; transform-origin: bottom left; }
+    .idle-raiden .chibi-line { bottom: 94%; right: 14%; transform-origin: bottom right; }
+
+    .tap-hint {
+      margin: 0;
+      font: 400 clamp(.45rem, 1.5vw, .6rem)/1.7 var(--pixel);
+      color: #b3648b;
+      text-shadow: 1px 1px 0 rgba(255,255,255,.7);
+      animation: soft-pulse 1.8s steps(2, end) infinite;
+    }
+
+    @keyframes idle-bob {
+      0%, 100% { transform: translateY(0) rotate(-1deg); }
+      50% { transform: translateY(-6px) rotate(1deg); }
+    }
+
+    @keyframes chibi-hop {
+      0%, 100% { transform: translateY(0) scaleY(1); }
+      25% { transform: translateY(-20px) scaleY(1.07); }
+      55% { transform: translateY(0) scaleY(.9); }
+      78% { transform: translateY(-6px) scaleY(1); }
+    }
+
+    .music-toggle {
+      position: fixed;
+      z-index: 14;
+      top: max(10px, env(safe-area-inset-top));
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 8px 12px 9px;
+      border: 3px solid #714e70;
+      border-radius: 999px;
+      background: #fff8de;
+      box-shadow: 3px 3px 0 #b47a95;
+      color: #6d4a67;
+      font: 400 clamp(.42rem, 1.4vw, .55rem)/1 var(--pixel);
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 120ms ease, box-shadow 120ms ease, background 120ms ease;
+    }
+
+    .music-toggle:hover { background: #fffdf2; }
+    .music-toggle:active { transform: translate(-50%, 3px); box-shadow: 1px 1px 0 #b47a95; }
+    .music-toggle:focus-visible { outline: 3px dotted white; outline-offset: 4px; }
+    .music-toggle[data-on="false"] { opacity: .68; }
+
+    .signature {
+      position: fixed;
+      z-index: 8;
+      bottom: max(18px, env(safe-area-inset-bottom));
+      left: 50%;
+      margin: 0;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font: 400 clamp(.5rem, 1.5vw, .68rem)/1.6 var(--pixel);
+      color: #75506f;
+      text-shadow: 1px 1px 0 white;
+      animation: soft-pulse 2s steps(2, end) infinite;
+    }
+
+    @keyframes soft-pulse { 50% { opacity: .58; } }
+
+    .burst-piece {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      color: var(--color);
+      font-size: var(--size);
+      animation: burst 1.45s cubic-bezier(.1,.7,.25,1) var(--delay) both;
+    }
+
+    @keyframes burst {
+      0% { opacity: 0; transform: translate(-50%, -50%) scale(.2); }
+      12% { opacity: 1; }
+      100% { opacity: 0; transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y))) rotate(var(--spin)) scale(1.1); }
+    }
+
+    @media (max-width: 600px) {
+      .storybook { min-height: 470px; }
+      .page { padding: 18px 12px 86px; }
+      .page-inner { gap: 17px; }
+      .letter-card { padding: 18px 16px 55%; }
+      .letter-card .hand-message { font-size: clamp(1.45rem, 6.5vw, 2.2rem); }
+      .message-panel { min-height: 260px; }
+      .fart-tab { padding: 8px 6px; font-size: .82rem; }
+      .fart-cloud { right: 0; }
+      .runner-track { bottom: 70px; }
+      .greet-sprite { width: clamp(66px, 21vw, 92px); }
+      .greet-bubble { width: min(58vw, 210px); padding: 9px 10px 10px; }
+      .idle-chibi { width: clamp(82px, 25vw, 112px); }
+      .idle-wei, .idle-hanako { top: 5%; }
+      .idle-sasuke, .idle-raiden { bottom: 8%; }
+      .chibi-line { max-width: min(60vw, 200px); }
+      .finale-card { width: min(74vw, 650px); padding-inline: 20px; }
+      .finale-card .hand-message { font-size: clamp(2.15rem, 11vw, 3.3rem); }
+    }
+
+    @media (max-height: 650px) {
+      .page-inner { transform: scale(.88); }
+      .envelope, .mail-open { width: min(62vw, 310px); }
+      .mail-open { margin-top: min(30vw, 150px); }
+      .idle-chibi { width: 94px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+      .page { transition-duration: .01ms; }
+      .active .chibi-greet, .active .greet-sprite { animation-delay: 0ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sparkle-field" aria-hidden="true"></div>
+  <div class="burst-field" aria-hidden="true"></div>
+
+  <audio id="soundtrack" loop preload="auto">
+    <source src="assets/hopelessly-devoted.mp3" type="audio/mpeg">
+    <source src="assets/hopelessly-devoted.m4a" type="audio/mp4">
+    <source src="assets/hopelessly-devoted.ogg" type="audio/ogg">
+  </audio>
+  <button class="music-toggle" type="button" data-on="true" hidden>♪ music on</button>
+
+  <main class="storybook" aria-live="polite">
+    <section class="page active" data-page="1" aria-label="A letter for Trisha">
+      <div class="page-inner">
+        <p class="pixel-kicker">for my baby beta kitten <span class="mini-stars">✦</span></p>
+        <div class="envelope" aria-label="A closed cream envelope with a heart seal">
+          <span class="stamp-lines" aria-hidden="true"></span>
+          <span class="wax-seal" aria-hidden="true">♥</span>
+        </div>
+      </div>
+      <div class="button-row"><button class="next-button open-button" type="button">open</button></div>
+    </section>
+
+    <section class="page" data-page="2" aria-label="Happy girlfriend day">
+      <div class="page-inner">
+        <div class="mail-open" aria-label="An opened letter">
+          <div class="flap"></div>
+          <div class="letter-card">
+            <p class="hand-message">happy girlfriend day my love</p>
+          </div>
+          <div class="pocket"><span class="stamp-lines" aria-hidden="true"></span></div>
+          <span class="tiny-note">for my one and only ♡</span>
+        </div>
+      </div>
+      <div class="runner-track to-right" aria-hidden="true"><img src="assets/wei-run.png" alt=""></div>
+      <div class="chibi-greet at-right">
+        <p class="greet-bubble">hi trisha! i'm wei, and gurehmat reallyyyyy loves you</p>
+        <img class="greet-sprite" src="assets/wei.png" alt="">
+      </div>
+      <div class="button-row"><button class="next-button" type="button">next</button></div>
+    </section>
+
+    <section class="page" data-page="3" aria-label="You make every day feel softer">
+      <div class="page-inner">
+        <div class="message-panel has-secret">
+          <p class="hand-message">My thoughts are filled with your soft, beautiful voice and my dreams are filled with all your cute little mannerisms.</p>
+          <button class="fart-tab" type="button" aria-label="secret button: click me">click me</button>
+          <div class="fart-cloud" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="runner-track to-left" aria-hidden="true"><img src="assets/hanako-run.png" alt=""></div>
+      <div class="chibi-greet at-left">
+        <p class="greet-bubble">hi trisha! i'm hanako, and gurehmat told me he lovesss to baby you</p>
+        <img class="greet-sprite" src="assets/hanako.png" alt="">
+      </div>
+      <div class="button-row"><button class="next-button" type="button">next</button></div>
+    </section>
+
+    <section class="page" data-page="4" aria-label="I'm so lucky it's you">
+      <div class="page-inner">
+        <div class="message-panel"><p class="hand-message">I cherish every single moment I get with you so much more than you realize</p></div>
+      </div>
+      <div class="runner-track to-right flip-sprite" aria-hidden="true"><img src="assets/sasuke-run.png" alt=""></div>
+      <div class="chibi-greet at-right">
+        <p class="greet-bubble">hi trisha! i'm sasuke, i heard that gurehmat wants to cuddle with you until you fall asleep together</p>
+        <img class="greet-sprite" src="assets/sasuke.png" alt="">
+      </div>
+      <div class="button-row"><button class="next-button" type="button">next</button></div>
+    </section>
+
+    <section class="page" data-page="5" aria-label="I love you more than I can say">
+      <div class="page-inner">
+        <div class="message-panel"><p class="hand-message">i love you more than i can say</p></div>
+      </div>
+      <div class="runner-track to-left" aria-hidden="true"><img src="assets/raiden-run.png" alt=""></div>
+      <div class="chibi-greet at-left">
+        <p class="greet-bubble">hi trisha! i'm raiden, gurehmat actually bribed genshin to give you five stars</p>
+        <img class="greet-sprite" src="assets/raiden.png" alt="">
+      </div>
+      <div class="button-row"><button class="next-button" type="button">one more</button></div>
+    </section>
+
+    <section class="page finale" data-page="6" aria-label="Happy girlfriend day, Trisha. I love you.">
+      <button class="idle-chibi idle-wei" type="button" data-chibi="wei" aria-label="talk to wei">
+        <img src="assets/wei.png" alt="">
+        <span class="chibi-line"></span>
+      </button>
+      <button class="idle-chibi idle-hanako" type="button" data-chibi="hanako" aria-label="talk to hanako">
+        <img src="assets/hanako.png" alt="">
+        <span class="chibi-line"></span>
+      </button>
+      <button class="idle-chibi idle-sasuke" type="button" data-chibi="sasuke" aria-label="talk to sasuke">
+        <img src="assets/sasuke.png" alt="">
+        <span class="chibi-line"></span>
+      </button>
+      <button class="idle-chibi idle-raiden" type="button" data-chibi="raiden" aria-label="talk to raiden">
+        <img src="assets/raiden.png" alt="">
+        <span class="chibi-line"></span>
+      </button>
+      <div class="page-inner finale-inner">
+        <div class="finale-card">
+          <p class="pixel-kicker">♡ level complete ♡</p>
+          <p class="hand-message">happy gf day, trisha<br>i love you</p>
+        </div>
+        <p class="tap-hint">psst… tap us ♡</p>
+      </div>
+      <p class="signature">made with love by gurehmat ♡</p>
+    </section>
+  </main>
+
+  <script>
+    const pages = [...document.querySelectorAll('.page')];
+    const sparkleField = document.querySelector('.sparkle-field');
+    const burstField = document.querySelector('.burst-field');
+    let currentPage = 0;
+    let changing = false;
+
+    function makeSparkles() {
+      const symbols = ['♡', '♥', '✦', '·', '✧'];
+      const colors = ['#ffffff', '#fff4c7', '#f69ab8', '#e9d8ff'];
+
+      for (let i = 0; i < 24; i++) {
+        const item = document.createElement('span');
+        item.className = 'floaty';
+        item.textContent = symbols[i % symbols.length];
+        item.style.setProperty('--left', `${(i * 37 + 7) % 100}%`);
+        item.style.setProperty('--size', `${8 + (i % 5) * 3}px`);
+        item.style.setProperty('--speed', `${9 + (i % 7) * 1.35}s`);
+        item.style.setProperty('--delay', `${-((i * 1.7) % 13)}s`);
+        item.style.setProperty('--color', colors[i % colors.length]);
+        sparkleField.appendChild(item);
+      }
+    }
+
+    function heartBurst() {
+      burstField.replaceChildren();
+      const pieces = ['♥', '♡', '✦', '♥', '✧'];
+      const colors = ['#e86f9a', '#fff8c8', '#ffffff', '#a77cd1', '#ef9abb'];
+
+      for (let i = 0; i < 34; i++) {
+        const angle = (Math.PI * 2 * i) / 34 + (i % 3) * .08;
+        const distance = 120 + (i % 6) * 28;
+        const piece = document.createElement('span');
+        piece.className = 'burst-piece';
+        piece.textContent = pieces[i % pieces.length];
+        piece.style.setProperty('--x', `${Math.cos(angle) * distance}px`);
+        piece.style.setProperty('--y', `${Math.sin(angle) * distance}px`);
+        piece.style.setProperty('--spin', `${(i % 2 ? 1 : -1) * (80 + i * 9)}deg`);
+        piece.style.setProperty('--size', `${12 + (i % 5) * 4}px`);
+        piece.style.setProperty('--delay', `${(i % 7) * 20}ms`);
+        piece.style.setProperty('--color', colors[i % colors.length]);
+        burstField.appendChild(piece);
+      }
+      window.setTimeout(() => burstField.replaceChildren(), 1900);
+    }
+
+    function goNext() {
+      if (changing || currentPage >= pages.length - 1) return;
+      changing = true;
+
+      const oldPage = pages[currentPage];
+      const newPage = pages[currentPage + 1];
+      oldPage.classList.add('leaving');
+      oldPage.classList.remove('active');
+      newPage.classList.add('active');
+      currentPage += 1;
+
+      if (currentPage === pages.length - 1) heartBurst();
+
+      window.setTimeout(() => {
+        oldPage.classList.remove('leaving');
+        changing = false;
+        newPage.querySelector('button')?.focus({ preventScroll: true });
+      }, 420);
+    }
+
+    document.querySelectorAll('.next-button').forEach(button => {
+      button.addEventListener('click', goNext);
+    });
+
+    document.addEventListener('pointerdown', startMusic, { once: true });
+    document.addEventListener('keydown', startMusic, { once: true });
+
+    const chibiLines = {
+      wei: [
+        "helloooo! how'd you like it??",
+        "gurehmat put this whole thing together for you",
+        "he thinks about you way too much. it's a problem",
+        "tap me again, i've got more ♡"
+      ],
+      hanako: [
+        "hi trisha!! you smiled just now, i saw it",
+        "happy girlfriend day!! ♡",
+        "we all agreed you're the cutest. it was unanimous",
+        "he practiced saying this like six times"
+      ],
+      sasuke: [
+        "tch. i wish naruto made this for me for bf day",
+        "he's lucky to have you. tell him i said that",
+        "...fine. it was cute. happy gf day",
+        "you two are kinda perfect. don't tell him i said that"
+      ],
+      raiden: [
+        "TRISHA!! hiii ♡",
+        "did you find the secret button? worth it",
+        "gurehmat reallyyyyy loves you. like, a lot a lot",
+        "one more tap for good luck!"
+      ]
+    };
+
+    const chibiTimers = new WeakMap();
+
+    document.querySelectorAll('.idle-chibi').forEach(chibi => {
+      const bubble = chibi.querySelector('.chibi-line');
+      const lines = chibiLines[chibi.dataset.chibi] ?? [];
+      let index = 0;
+
+      chibi.addEventListener('click', () => {
+        if (!lines.length) return;
+        bubble.textContent = lines[index % lines.length];
+        index += 1;
+
+        chibi.classList.remove('talking');
+        void chibi.offsetWidth;
+        chibi.classList.add('talking');
+
+        window.clearTimeout(chibiTimers.get(chibi));
+        chibiTimers.set(chibi, window.setTimeout(() => chibi.classList.remove('talking'), 3600));
+      });
+    });
+
+    const soundtrack = document.getElementById('soundtrack');
+    const musicToggle = document.querySelector('.music-toggle');
+    let musicWanted = true;
+
+    soundtrack.volume = 0.45;
+
+    soundtrack.addEventListener('loadedmetadata', () => { musicToggle.hidden = false; });
+    soundtrack.addEventListener('canplay', () => { musicToggle.hidden = false; });
+    soundtrack.addEventListener('error', () => { musicToggle.hidden = true; });
+
+    function startMusic() {
+      if (!musicWanted || !soundtrack.paused) return;
+      soundtrack.play().catch(() => {});
+    }
+
+    musicToggle.addEventListener('click', () => {
+      musicWanted = !musicWanted;
+      musicToggle.dataset.on = String(musicWanted);
+      musicToggle.textContent = musicWanted ? '♪ music on' : '♪ music off';
+      if (musicWanted) soundtrack.play().catch(() => {}); else soundtrack.pause();
+    });
+
+    let audioCtx = null;
+
+    function playFartSound() {
+      const AudioCtor = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtor) return;
+      if (!audioCtx) audioCtx = new AudioCtor();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+
+      const now = audioCtx.currentTime;
+      const length = 0.62;
+      const out = audioCtx.createGain();
+      out.gain.value = 0.45;
+      out.connect(audioCtx.destination);
+
+      const body = audioCtx.createOscillator();
+      body.type = 'sawtooth';
+      body.frequency.setValueAtTime(165, now);
+      body.frequency.exponentialRampToValueAtTime(62, now + length * 0.7);
+      body.frequency.exponentialRampToValueAtTime(44, now + length);
+
+      // the wobble that makes it sound like a raspberry instead of a beep
+      const flutter = audioCtx.createOscillator();
+      flutter.type = 'square';
+      flutter.frequency.setValueAtTime(28, now);
+      flutter.frequency.linearRampToValueAtTime(13, now + length);
+      const flutterDepth = audioCtx.createGain();
+      flutterDepth.gain.setValueAtTime(38, now);
+      flutterDepth.gain.linearRampToValueAtTime(14, now + length);
+      flutter.connect(flutterDepth).connect(body.frequency);
+
+      const muffle = audioCtx.createBiquadFilter();
+      muffle.type = 'lowpass';
+      muffle.frequency.setValueAtTime(1000, now);
+      muffle.frequency.exponentialRampToValueAtTime(300, now + length);
+
+      const bodyGain = audioCtx.createGain();
+      bodyGain.gain.setValueAtTime(0.0001, now);
+      bodyGain.gain.exponentialRampToValueAtTime(1, now + 0.045);
+      bodyGain.gain.exponentialRampToValueAtTime(0.0001, now + length);
+      body.connect(muffle).connect(bodyGain).connect(out);
+
+      const frames = Math.floor(audioCtx.sampleRate * 0.2);
+      const buffer = audioCtx.createBuffer(1, frames, audioCtx.sampleRate);
+      const data = buffer.getChannelData(0);
+      for (let i = 0; i < frames; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / frames);
+      const air = audioCtx.createBufferSource();
+      air.buffer = buffer;
+      const airBand = audioCtx.createBiquadFilter();
+      airBand.type = 'bandpass';
+      airBand.frequency.value = 620;
+      const airGain = audioCtx.createGain();
+      airGain.gain.setValueAtTime(0.28, now);
+      airGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+      air.connect(airBand).connect(airGain).connect(out);
+
+      body.start(now);
+      body.stop(now + length + 0.05);
+      flutter.start(now);
+      flutter.stop(now + length + 0.05);
+      air.start(now);
+    }
+
+    function fartWind(cloud) {
+      cloud.replaceChildren();
+      const label = document.createElement('span');
+      label.className = 'fart-whoosh';
+      label.textContent = 'pffft~';
+      cloud.appendChild(label);
+
+      for (let i = 0; i < 4; i++) {
+        const streak = document.createElement('span');
+        streak.className = 'fart-line';
+        streak.style.setProperty('--len', `${34 + (i % 3) * 16}px`);
+        streak.style.setProperty('--x', `${52 + i * 18}px`);
+        streak.style.setProperty('--y', `${-14 + i * 11}px`);
+        streak.style.setProperty('--delay', `${i * 55}ms`);
+        cloud.appendChild(streak);
+      }
+
+      for (let i = 0; i < 7; i++) {
+        const puff = document.createElement('span');
+        puff.className = 'fart-puff';
+        puff.style.setProperty('--size', `${18 + (i % 4) * 8}px`);
+        puff.style.setProperty('--x', `${28 + i * 14 + (i % 2) * 10}px`);
+        puff.style.setProperty('--y', `${-18 + (i % 3) * 16 - i * 4}px`);
+        puff.style.setProperty('--spin', `${(i % 2 ? 1 : -1) * (20 + i * 12)}deg`);
+        puff.style.setProperty('--delay', `${i * 45}ms`);
+        cloud.appendChild(puff);
+      }
+
+      window.setTimeout(() => cloud.replaceChildren(), 1100);
+    }
+
+    document.querySelectorAll('.fart-tab').forEach(tab => {
+      tab.addEventListener('click', event => {
+        event.stopPropagation();
+        const panel = tab.closest('.message-panel');
+        const cloud = panel?.querySelector('.fart-cloud');
+        if (cloud) fartWind(cloud);
+        playFartSound();
+      });
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'ArrowRight' || event.key === 'Enter' || event.key === ' ') {
+        const target = event.target;
+        if (target instanceof HTMLButtonElement && (event.key === 'Enter' || event.key === ' ')) return;
+        event.preventDefault();
+        goNext();
+      }
+    });
+
+    makeSparkles();
+  </script>
+</body>
+</html>
