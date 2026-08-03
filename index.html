@@ -1119,23 +1119,34 @@
     };
 
     const chibiTimers = new WeakMap();
+    const idleChibis = [...document.querySelectorAll('.idle-chibi')];
 
-    document.querySelectorAll('.idle-chibi').forEach(chibi => {
+    function closeChibiSpeech(chibi) {
+      chibi.classList.remove('talking');
+      window.clearTimeout(chibiTimers.get(chibi));
+      chibiTimers.delete(chibi);
+    }
+
+    idleChibis.forEach(chibi => {
       const bubble = chibi.querySelector('.chibi-line');
       const lines = chibiLines[chibi.dataset.chibi] ?? [];
       let index = 0;
 
       chibi.addEventListener('click', () => {
         if (!lines.length) return;
+
+        idleChibis.forEach(otherChibi => {
+          if (otherChibi !== chibi) closeChibiSpeech(otherChibi);
+        });
+
         bubble.textContent = lines[index % lines.length];
         index += 1;
 
-        chibi.classList.remove('talking');
+        closeChibiSpeech(chibi);
         void chibi.offsetWidth;
         chibi.classList.add('talking');
 
-        window.clearTimeout(chibiTimers.get(chibi));
-        chibiTimers.set(chibi, window.setTimeout(() => chibi.classList.remove('talking'), 3600));
+        chibiTimers.set(chibi, window.setTimeout(() => closeChibiSpeech(chibi), 3600));
       });
     });
 
